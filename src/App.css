@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+body {
+  background-color: aliceblue;
+}
+.password-generator {
+  max-width: 400px;
+  background-color: #ffffff;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.password-generator h2 {
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  text-align: center;
+  color: #007bff;
+  font-weight: 700;
+  font-size: 20px;
+}
+.input-group,
+.checkbox-group,
+.generate-button {
+  margin-bottom: 15px;
+}
+.input-group {
+  margin-left: 15px;
+  font-size: 18px;
+}
+.input-group input {
+  margin-top: 10px;
+  width: 100%;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+  font-size: 18px;
+  padding-left: 5px;
+}
+input[type="number"] {
+  outline: none;
+}
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+  margin-left: 15px;
+}
+.checkbox-group input {
+  margin-right: 10px;
+}
+.generate-button {
+  margin-left: 15px;
+  padding: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #0056b3;
+}
+.generate-button:hover {
+  background-color: #007bff;
+}
+.generate-password {
+  margin-bottom: 10px;
+  display: flex;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+  overflow: hidden;
+}
+.generate-password input {
+  width: 100%;
+}
+input[type="text"] {
+  border: none;
+  flex: 1;
+  padding: 0 10px;
+  outline: none;
+}
+.copy-button {
+  border: none;
+  font-size: 20px;
+  font-weight: 500;
+  cursor: pointer;
+  text-transform: capitalize;
+  padding: 5px;
+  background-color: green;
+  color: #ffffff;
+}
